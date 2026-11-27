@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAINPACK — Rainy Day Companion | Interactive 360° 3D Showcase</title>
+  <meta name="description" content="RAINPACK — Rainy Day Companion. Scroll through Model 1 Backpack Style and Model 2 Crossbody Style in interactive 360° 3D with full product specifications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;1,800;1,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===================================================================
+       SECTION 01 — HERO LANDING ("RAINPACK · RAINY DAY COMPANION")
+       =================================================================== -->
+  <section class="hero-screen" id="hero" aria-label="RAINPACK Hero">
+    <div class="hero-backdrop" aria-hidden="true"></div>
+    <div class="hero-rain-overlay" aria-hidden="true"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="hero-nav">
+      <a class="logo-pill" href="#hero" aria-label="RAINPACK Home">
+        <img src="assets/images/brand-logo.png" alt="RAINPACK" />
+      </a>
+
+      <nav class="hero-links" aria-label="Primary navigation">
+        <a href="#craft">About</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#details-backpack">Model 1</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#details-crossbody">Model 2</a>
+      </nav>
+
+      <a class="hero-nav-cta" href="#details-backpack">
+        <span>Explore more</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+    </header>
+
+    <!-- Main Hero Copy -->
+    <div class="hero-body">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span>RAINPACK</span>
+        </div>
+
+        <h1 class="hero-brand-title">
+          <span class="txt-sky">RAIN</span><span class="txt-white">PACK</span>
+        </h1>
+        <p class="hero-tagline">
+          <span class="txt-white">RAINY DAY</span> <span class="txt-ice">COMPANION</span>
+        </p>
+
+        <p class="hero-lead">
+          Stay dry, stay worry-free.<br />
+          RainPack protects your belongings<br />
+          wherever you go.
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="btn-explore-pill" href="#details-backpack">
+            <span>EXPLORE MORE</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <span class="cta-divider" aria-hidden="true"></span>
+          <span class="cta-subtext">Lightweight. Waterproof. Reliable.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar: 3 Feature Icons + 01 / 03 Quick Jump Arrows -->
+    <footer class="hero-footer">
+      <div class="hero-pillars">
+        <a class="pillar-item" href="#craft">
+          <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 4L7 8.5v8.2c0 7.1 4.7 13.5 11 15.3 6.3-1.8 11-8.2 11-15.3V8.5L18 4z" />
+            <path d="M18 11.5c-2.6 3.2-4 5.3-4 7.2a4 4 0 0 0 8 0c0-1.9-1.4-4-4-7.2z" />
+          </svg>
+          <span>Waterproof<br />Protection</span>
+        </a>
+
+        <span class="pillar-sep" aria-hidden="true"></span>
+
+        <a class="pillar-item" href="#details-backpack">
+          <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M28 7C20 7 12 13 9.5 23.5c-.4 1.5-.8 3.2-1 5.5" />
+            <path d="M28 7c0 8.5-5.5 15.5-15.5 17.5" />
+            <path d="M21 14L11 24" />
+            <path d="M16 11.5v5" />
+            <path d="M20.5 18.5h-5" />
+          </svg>
+          <span>Ultra<br />Lightweight</span>
+        </a>
+
+        <span class="pillar-sep" aria-hidden="true"></span>
+
+        <a class="pillar-item" href="#details-crossbody">
+          <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 9V7a4 4 0 0 1 8 0v2" />
+            <rect x="9" y="9" width="18" height="21" rx="5" />
+            <rect x="13" y="19" width="10" height="7" rx="2" />
+            <line x1="13" y1="22" x2="23" y2="22" />
+            <path d="M9 14H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+            <path d="M27 14h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2" />
+          </svg>
+          <span>Universal<br />Fit</span>
+        </a>
+      </div>
+
+      <div class="slide-pager">
+        <span class="pager-count"><strong>01</strong> / 03</span>
+        <span class="pager-line" aria-hidden="true"></span>
+        <a class="pager-circle" href="#details-crossbody" aria-label="Jump to Model 2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </a>
+        <a class="pager-circle" href="#details-backpack" aria-label="Scroll to Model 1 Info">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ===================================================================
+       SECTION 02 — THÔNG TIN SẢN PHẨM 01: RAINPACK BACKPACK STYLE
+       =================================================================== -->
+  <section class="detail-section" id="details-backpack">
+    <div class="container detail-grid">
+      <div class="product-gallery" data-gallery="backpack">
+        <div class="gallery-main" role="button" tabindex="0" aria-label="Zoom Backpack image">
+          <span class="gallery-badge">MODEL 1 · 4 STUDIO ANGLES</span>
+          <img src="assets/images/p1-front.png" alt="RAINPACK Model 1 Backpack Front" class="gallery-main-img" />
+          <span class="gallery-zoom-hint">Click to zoom</span>
+        </div>
+        <div class="gallery-thumbs">
+          <button class="thumb-btn active" type="button" data-src="assets/images/p1-front.png" data-caption="Model 1 · Backpack Style — Front View">
+            <img src="assets/images/p1-front.png" alt="Front" />
+            <span>Front</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p1-side.png" data-caption="Model 1 · Backpack Style — Side Profile">
+            <img src="assets/images/p1-side.png" alt="Side" />
+            <span>Side</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p1-back.png" data-caption="Model 1 · Backpack Style — Back & Straps">
+            <img src="assets/images/p1-back.png" alt="Back" />
+            <span>Back</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p1-bottom.png" data-caption="Model 1 · Backpack Style — Reinforced Base">
+            <img src="assets/images/p1-bottom.png" alt="Base" />
+            <span>Base</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <div class="detail-meta">
+          <span class="code-pill">THE RAINPACK / 01</span>
+          <span class="ready-pill">● 360° 3D Ready</span>
+        </div>
+        <h2 class="detail-title">RAINPACK Drawstring Backpack</h2>
+        <p class="detail-lead">
+          Thiết kế balo dây rút chống nước phom đứng tối giản, loại bỏ khóa kéo cồng kềnh để mang lại
+          khả năng bảo vệ toàn diện trong mọi cơn mưa đô thị.
+        </p>
+
+        <ul class="detail-bullets">
+          <li>
+            <span class="bullet-check">✓</span>
+            <div>
+              <strong>Miệng dây rút chống thấm 1 chạm</strong>
+              <p>Chốt khóa Matte Black đàn hồi mượt mà, đóng kín miệng balo tức thì chỉ bằng một tay.</p>
+            </div>
+          </li>
+          <li>
+            <span class="bullet-check">✓</span>
+            <div>
+              <strong>Quai đeo vai công thái học có đệm</strong>
+              <p>Hai quai đeo uốn cong ôm vai kết hợp khóa tăng chỉnh đen nhám chắc chắn, đeo nhẹ suốt cả ngày.</p>
+            </div>
+          </li>
+          <li>
+            <span class="bullet-check">✓</span>
+            <div>
+              <strong>Đáy balo may gia cố giữ phom</strong>
+              <p>Giữ dáng gọn gàng ngay cả khi mang laptop, áo khoác và vật dụng di chuyển hằng ngày.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="spec-mini-grid">
+          <div class="spec-mini"><span>Mã sản phẩm</span><strong>RP-01 · Backpack</strong></div>
+          <div class="spec-mini"><span>Chất liệu</span><strong>PU Matte Waterproof</strong></div>
+          <div class="spec-mini"><span>Phụ kiện</span><strong>Khóa Matte Black</strong></div>
+          <div class="spec-mini"><span>Model 3D</span><strong>rainpack1.fbx (PBR)</strong></div>
+        </div>
+
+        <div class="detail-actions">
+          <a class="btn-navy" href="#model-1">↓ Xem mô hình 3D Model 1</a>
+          <a class="btn-ghost" href="#details-crossbody">Xem sản phẩm Model 2</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       SECTION 03 — 3D SẢN PHẨM 01: MODEL 1. BACKPACK STYLE
+       =================================================================== -->
+  <section class="split-showcase" id="model-1" data-product-id="backpack" aria-label="Model 1 Backpack Style 3D Showcase">
+    <!-- Left 66%: Ice-Blue Radial Studio 3D Stage -->
+    <div class="stage-pane weather-studio" data-stage="backpack">
+      <div class="studio-halo halo-outer" aria-hidden="true"></div>
+      <div class="studio-halo halo-inner" aria-hidden="true"></div>
+
+      <header class="stage-header">
+        <div class="stage-brand-left">
+          <a class="logo-pill logo-pill-sm" href="#hero" aria-label="Back to Top">
+            <img src="assets/images/brand-logo.png" alt="RAINPACK" />
+          </a>
+          <span class="stage-vsep" aria-hidden="true"></span>
+          <span class="stage-companion">RAINY DAY COMPANION</span>
+        </div>
+
+        <div class="stage-model-label">MODEL 1. BACKPACK STYLE</div>
+      </header>
+
+      <!-- Dedicated Live Three.js Canvas for Model 1 -->
+      <canvas class="three-canvas" id="canvas-backpack" aria-label="Interactive 3D Model 1 RAINPACK Backpack"></canvas>
+
+      <!-- Floating 360° Curved Arrow Badge -->
+      <button class="badge-360" type="button" data-toggle-rotate="backpack" title="Toggle 360° auto-rotation" aria-pressed="true">
+        <span class="badge-360-num">360°</span>
+        <svg class="badge-360-arc" viewBox="0 0 110 38" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 10C6 14 4 24 22 29c14 4 36 5 52 2" />
+          <path d="M92 10c12 4 14 13-2 19-4 1.5-8 2.5-13 3" />
+          <polyline points="56 23 64 31 55 36" />
+        </svg>
+      </button>
+
+      <!-- Loading Indicator -->
+      <div class="stage-loader" data-loader="backpack">
+        <div class="loader-pill-card">
+          <div class="loader-spinner"></div>
+          <div class="loader-info">
+            <strong>Loading Model 1 (3D)...</strong>
+            <div class="loader-track"><div class="loader-bar" data-loader-bar="backpack"></div></div>
+            <span data-loader-text="backpack">Preparing 3D mesh...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Stage Bar -->
+      <footer class="stage-footer">
+        <div class="explore-360-group">
+          <div class="explore-360-label">
+            <svg width="26" height="14" viewBox="0 0 32 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="2" y1="7" x2="30" y2="7" />
+              <polyline points="7 2 2 7 7 12" />
+              <polyline points="25 2 30 7 25 12" />
+            </svg>
+            <span>EXPLORE 360°</span>
+          </div>
+
+          <div class="angle-bar" data-angle-bar="backpack" role="group" aria-label="Model 1 Camera Angles">
+            <button class="angle-chip active" data-target="backpack" data-angle="front" type="button">Front</button>
+            <button class="angle-chip" data-target="backpack" data-angle="hero" type="button">3/4</button>
+            <button class="angle-chip" data-target="backpack" data-angle="back" type="button">Back</button>
+            <button class="angle-chip" data-target="backpack" data-angle="left" type="button">Side</button>
+            <button class="angle-chip" data-target="backpack" data-angle="top" type="button">Top</button>
+            <span class="angle-sep" aria-hidden="true"></span>
+            <button class="angle-chip icon-chip" data-zoom-out="backpack" type="button" title="Zoom Out">−</button>
+            <button class="angle-chip icon-chip" data-zoom-in="backpack" type="button" title="Zoom In">+</button>
+            <button class="angle-chip icon-chip" data-reset="backpack" type="button" title="Reset View">↺</button>
+          </div>
+        </div>
+
+        <div class="stage-cta-group">
+          <button class="btn-stage-white" type="button" data-open-tryon="backpack">Try it on</button>
+          <a class="btn-stage-white" href="#details-backpack">View details</a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Right 34%: Deep Midnight Navy Editorial Panel -->
+    <aside class="info-pane">
+      <div class="info-top-row">
+        <span class="info-index">THE RAINPACK / 01</span>
+        <span class="info-rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="info-main">
+        <h2 class="info-headline">
+          READY FOR<br />
+          EVERY<br />
+          <span class="txt-sky">RAINY</span> DAY.
+        </h2>
+
+        <p class="info-copy">
+          A lightweight and durable rain cover that keeps your backpack safe and dry, no matter the weather.
+        </p>
+
+        <div class="feature-rows" data-feature-list="backpack">
+          <button class="feature-row active" type="button" data-target="backpack" data-angle="hero">
+            <span class="feature-num">01</span>
+            <svg class="feature-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 5C12.5 12 9 16.7 9 21.5a9 9 0 0 0 18 0C27 16.7 23.5 12 18 5z"/>
+              <path d="M14.5 22a3.5 3.5 0 0 0 3.5 3.5"/>
+              <circle cx="28" cy="11" r="1.2" fill="currentColor" stroke="none"/>
+              <circle cx="8" cy="12" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            <span class="feature-label">Waterproof Fabric</span>
+            <svg class="feature-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </button>
+
+          <button class="feature-row" type="button" data-target="backpack" data-angle="left">
+            <span class="feature-num">02</span>
+            <svg class="feature-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M29 7C20 7 12.5 13 9.5 23.5c-.5 1.7-.9 3.5-1 5.5"/>
+              <path d="M29 7c0 8.5-5.5 15.5-16 17.8"/>
+              <path d="M22 14L11 25"/>
+              <path d="M16.5 11.5v5.5"/>
+              <path d="M21 19h-5.5"/>
+            </svg>
+            <span class="feature-label">Lightweight Design</span>
+            <svg class="feature-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </button>
+
+          <button class="feature-row" type="button" data-target="backpack" data-angle="back">
+            <span class="feature-num">03</span>
+            <svg class="feature-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 9V7a4 4 0 0 1 8 0v2"/>
+              <rect x="9" y="9" width="18" height="21" rx="5"/>
+              <rect x="13" y="19" width="10" height="7" rx="2"/>
+              <line x1="13" y1="22" x2="23" y2="22"/>
+              <path d="M9 14H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>
+              <path d="M27 14h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2"/>
+            </svg>
+            <span class="feature-label">Adjustable Straps</span>
+            <svg class="feature-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="info-footer">
+        <span class="info-brand-tag">RAINPACK — RAINY DAY COMPANION</span>
+        <div class="slide-pager slide-pager-compact">
+          <span class="pager-count"><strong>02</strong> / 03</span>
+          <a class="pager-circle pager-sm" href="#details-backpack" aria-label="Back to Model 1 Details">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+          </a>
+          <a class="pager-circle pager-sm" href="#details-crossbody" aria-label="Scroll to Model 2 Info">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </a>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ===================================================================
+       SECTION 04 — THÔNG TIN SẢN PHẨM 02: RAINPACK CROSSBODY STYLE
+       =================================================================== -->
+  <section class="detail-section detail-section-alt" id="details-crossbody">
+    <div class="container detail-grid detail-grid-reverse">
+      <div class="product-gallery" data-gallery="crossbody">
+        <div class="gallery-main" role="button" tabindex="0" aria-label="Zoom Crossbody image">
+          <span class="gallery-badge">MODEL 2 · 5 STUDIO ANGLES</span>
+          <img src="assets/images/p2-front.png" alt="RAINPACK Model 2 Crossbody Front" class="gallery-main-img" />
+          <span class="gallery-zoom-hint">Click to zoom</span>
+        </div>
+        <div class="gallery-thumbs gallery-thumbs-5">
+          <button class="thumb-btn active" type="button" data-src="assets/images/p2-front.png" data-caption="Model 2 · Crossbody Style — Front View">
+            <img src="assets/images/p2-front.png" alt="Front" />
+            <span>Front</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p2-angle.png" data-caption="Model 2 · Crossbody Style — 3/4 View">
+            <img src="assets/images/p2-angle.png" alt="3/4" />
+            <span>3/4</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p2-side.png" data-caption="Model 2 · Crossbody Style — Side View">
+            <img src="assets/images/p2-side.png" alt="Side" />
+            <span>Side</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p2-back.png" data-caption="Model 2 · Crossbody Style — Back View">
+            <img src="assets/images/p2-back.png" alt="Back" />
+            <span>Back</span>
+          </button>
+          <button class="thumb-btn" type="button" data-src="assets/images/p2-closeup.png" data-caption="Model 2 · Crossbody Style — Hardware Close-Up">
+            <img src="assets/images/p2-closeup.png" alt="Hardware" />
+            <span>Detail</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <div class="detail-meta">
+          <span class="code-pill">THE RAINPACK / 02</span>
+          <span class="ready-pill">● 360° 3D Ready</span>
+        </div>
+        <h2 class="detail-title">RAINPACK Drawstring Crossbody</h2>
+        <p class="detail-lead">
+          Phiên bản túi đeo chéo nhỏ gọn với phom dáng ngang hiện đại, dây đai bản rộng dệt họa tiết
+          chìm và cụm móc chữ D đen nhám cao cấp cho mọi hành trình linh hoạt.
+        </p>
+
+        <ul class="detail-bullets">
+          <li>
+            <span class="bullet-check">✓</span>
+            <div>
+              <strong>Cụm móc D-Ring & khóa dây rút Matte Black</strong>
+              <p>Phụ kiện nhựa kỹ thuật sơn lì chịu lực tốt, liên kết mượt giữa thân túi và dây đeo chéo.</p>
+            </div>
+          </li>
+          <li>
+            <span class="bullet-check">✓</span>
+            <div>
+              <strong>Dây đai đeo chéo bản rộng êm vai</strong>
+              <p>Bản dây dệt dày đồng màu Storm Navy, dễ tùy chỉnh độ dài để đeo chéo hoặc đeo vai.</p>
+            </div>
+          </li>
+          <li>
+            <span class="bullet-check">✓</span>
+            <div>
+              <strong>Miệng rút mở rộng, lấy đồ nhanh</strong>
+              <p>Tối ưu chứa điện thoại, ví, tai nghe, máy ảnh compact mà vẫn giữ phom gọn nhẹ.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="spec-mini-grid">
+          <div class="spec-mini"><span>Mã sản phẩm</span><strong>RP-02 · Crossbody</strong></div>
+          <div class="spec-mini"><span>Chất liệu</span><strong>PU Matte Waterproof</strong></div>
+          <div class="spec-mini"><span>Phụ kiện</span><strong>D-Ring Matte Black</strong></div>
+          <div class="spec-mini"><span>Model 3D</span><strong>rainpack2.fbx (PBR)</strong></div>
+        </div>
+
+        <div class="detail-actions">
+          <a class="btn-navy" href="#model-2">↓ Xem mô hình 3D Model 2</a>
+          <button class="btn-ghost" id="openSpecSheetBtn" type="button">Xem bảng tổng hợp góc nhìn</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       SECTION 05 — 3D SẢN PHẨM 02: MODEL 2. CROSSBODY STYLE
+       =================================================================== -->
+  <section class="split-showcase" id="model-2" data-product-id="crossbody" aria-label="Model 2 Crossbody Style 3D Showcase">
+    <!-- Left 66%: Ice-Blue Radial Studio 3D Stage -->
+    <div class="stage-pane weather-studio" data-stage="crossbody">
+      <div class="studio-halo halo-outer" aria-hidden="true"></div>
+      <div class="studio-halo halo-inner" aria-hidden="true"></div>
+
+      <header class="stage-header">
+        <div class="stage-brand-left">
+          <a class="logo-pill logo-pill-sm" href="#hero" aria-label="Back to Top">
+            <img src="assets/images/brand-logo.png" alt="RAINPACK" />
+          </a>
+          <span class="stage-vsep" aria-hidden="true"></span>
+          <span class="stage-companion">RAINY DAY COMPANION</span>
+        </div>
+
+        <div class="stage-model-label">MODEL 2. CROSSBODY STYLE</div>
+      </header>
+
+      <!-- Dedicated Live Three.js Canvas for Model 2 -->
+      <canvas class="three-canvas" id="canvas-crossbody" aria-label="Interactive 3D Model 2 RAINPACK Crossbody"></canvas>
+
+      <!-- Floating 360° Curved Arrow Badge -->
+      <button class="badge-360" type="button" data-toggle-rotate="crossbody" title="Toggle 360° auto-rotation" aria-pressed="true">
+        <span class="badge-360-num">360°</span>
+        <svg class="badge-360-arc" viewBox="0 0 110 38" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 10C6 14 4 24 22 29c14 4 36 5 52 2" />
+          <path d="M92 10c12 4 14 13-2 19-4 1.5-8 2.5-13 3" />
+          <polyline points="56 23 64 31 55 36" />
+        </svg>
+      </button>
+
+      <!-- Loading Indicator -->
+      <div class="stage-loader" data-loader="crossbody">
+        <div class="loader-pill-card">
+          <div class="loader-spinner"></div>
+          <div class="loader-info">
+            <strong>Loading Model 2 (3D)...</strong>
+            <div class="loader-track"><div class="loader-bar" data-loader-bar="crossbody"></div></div>
+            <span data-loader-text="crossbody">Preparing 3D mesh...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Stage Bar -->
+      <footer class="stage-footer">
+        <div class="explore-360-group">
+          <div class="explore-360-label">
+            <svg width="26" height="14" viewBox="0 0 32 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="2" y1="7" x2="30" y2="7" />
+              <polyline points="7 2 2 7 7 12" />
+              <polyline points="25 2 30 7 25 12" />
+            </svg>
+            <span>EXPLORE 360°</span>
+          </div>
+
+          <div class="angle-bar" data-angle-bar="crossbody" role="group" aria-label="Model 2 Camera Angles">
+            <button class="angle-chip active" data-target="crossbody" data-angle="front" type="button">Front</button>
+            <button class="angle-chip" data-target="crossbody" data-angle="hero" type="button">3/4</button>
+            <button class="angle-chip" data-target="crossbody" data-angle="back" type="button">Back</button>
+            <button class="angle-chip" data-target="crossbody" data-angle="left" type="button">Side</button>
+            <button class="angle-chip" data-target="crossbody" data-angle="top" type="button">Top</button>
+            <span class="angle-sep" aria-hidden="true"></span>
+            <button class="angle-chip icon-chip" data-zoom-out="crossbody" type="button" title="Zoom Out">−</button>
+            <button class="angle-chip icon-chip" data-zoom-in="crossbody" type="button" title="Zoom In">+</button>
+            <button class="angle-chip icon-chip" data-reset="crossbody" type="button" title="Reset View">↺</button>
+          </div>
+        </div>
+
+        <div class="stage-cta-group">
+          <button class="btn-stage-white" type="button" data-open-tryon="crossbody">Try it on</button>
+          <a class="btn-stage-white" href="#details-crossbody">View details</a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Right 34%: Deep Midnight Navy Editorial Panel -->
+    <aside class="info-pane">
+      <div class="info-top-row">
+        <span class="info-index">THE RAINPACK / 02</span>
+        <span class="info-rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="info-main">
+        <h2 class="info-headline">
+          READY FOR<br />
+          EVERY<br />
+          <span class="txt-sky">RAINY</span> DAY.
+        </h2>
+
+        <p class="info-copy">
+          A lightweight and durable crossbody and sling cover that keeps your bag safe and dry, no matter the weather.
+        </p>
+
+        <div class="feature-rows" data-feature-list="crossbody">
+          <button class="feature-row active" type="button" data-target="crossbody" data-angle="hero">
+            <span class="feature-num">01</span>
+            <svg class="feature-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 5C12.5 12 9 16.7 9 21.5a9 9 0 0 0 18 0C27 16.7 23.5 12 18 5z"/>
+              <path d="M14.5 22a3.5 3.5 0 0 0 3.5 3.5"/>
+              <circle cx="28" cy="11" r="1.2" fill="currentColor" stroke="none"/>
+              <circle cx="8" cy="12" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            <span class="feature-label">Waterproof Fabric</span>
+            <svg class="feature-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </button>
+
+          <button class="feature-row" type="button" data-target="crossbody" data-angle="left">
+            <span class="feature-num">02</span>
+            <svg class="feature-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M29 7C20 7 12.5 13 9.5 23.5c-.5 1.7-.9 3.5-1 5.5"/>
+              <path d="M29 7c0 8.5-5.5 15.5-16 17.8"/>
+              <path d="M22 14L11 25"/>
+              <path d="M16.5 11.5v5.5"/>
+              <path d="M21 19h-5.5"/>
+            </svg>
+            <span class="feature-label">Lightweight Design</span>
+            <svg class="feature-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </button>
+
+          <button class="feature-row" type="button" data-target="crossbody" data-angle="back">
+            <span class="feature-num">03</span>
+            <svg class="feature-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 9l9.5 13.5"/>
+              <path d="M26 7L14 23.5"/>
+              <rect x="13" y="14" width="10" height="7" rx="2" transform="rotate(-38 18 17.5)"/>
+              <circle cx="13.5" cy="26.5" r="3"/>
+            </svg>
+            <span class="feature-label">Adjustable Crossbody Strap</span>
+            <svg class="feature-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="info-footer">
+        <span class="info-brand-tag">RAINPACK — RAINY DAY COMPANION</span>
+        <div class="slide-pager slide-pager-compact">
+          <span class="pager-count"><strong>03</strong> / 03</span>
+          <a class="pager-circle pager-sm" href="#details-crossbody" aria-label="Back to Model 2 Details">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+          </a>
+          <a class="pager-circle pager-sm" href="#craft" aria-label="Scroll to Craft & Brand">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </a>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ===================================================================
+       SECTION 06 — CRAFTSMANSHIP & OFFICIAL RAINPACK BRAND IDENTITY
+       =================================================================== -->
+  <section class="craft-section" id="craft">
+    <div class="container">
+      <div class="craft-dark-card">
+        <div class="craft-media">
+          <img src="assets/images/p2-closeup.png" alt="Close-up hardware and waterproof fabric detail" />
+          <div class="craft-caption">
+            <span>MACRO DETAIL</span>
+            <strong>Matte Black D-Ring · Reinforced Stitch · PU Coating</strong>
+          </div>
+        </div>
+
+        <div class="craft-copy">
+          <span class="kicker-sky">MATERIAL ENGINEERING</span>
+          <h2>Hoàn thiện tỉ mỉ đến từng chi tiết nhỏ.</h2>
+          <p>
+            Đồng bộ từ lớp phủ chống nước bên ngoài, bộ phụ kiện sơn lì Matte Black cho tới nhãn nhận
+            diện thương hiệu RAINPACK chính hãng.
+          </p>
+
+          <div class="craft-grid">
+            <div class="craft-box">
+              <span>01</span>
+              <h4>Kháng nước Matte PU</h4>
+              <p>Bề mặt trượt nước tốt, ít bám bẩn và lau khô nhanh sau khi đi mưa.</p>
+            </div>
+            <div class="craft-box">
+              <span>02</span>
+              <h4>Dây rút đóng mở nhanh</h4>
+              <p>Chốt bấm trơn mượt kết hợp đầu bọc dây bo tròn chống tuột.</p>
+            </div>
+            <div class="craft-box">
+              <span>03</span>
+              <h4>Phụ kiện Matte Black</h4>
+              <p>Khóa tăng chỉnh và móc chữ D chịu lực cao, đồng nhất thẩm mỹ tối giản.</p>
+            </div>
+            <div class="craft-box">
+              <span>04</span>
+              <h4>Logo RAINPACK chuẩn</h4>
+              <p>Biểu tượng chữ A cách điệu hình balo sắc nét, tỷ lệ chuẩn 78 × 11.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Official Brand Identity Strip (from rainpack folder) -->
+      <div class="brand-identity-card">
+        <div class="brand-sheet-box" id="openGuidelineBtn" role="button" tabindex="0" aria-label="Zoom RAINPACK Brand Guideline">
+          <img src="assets/images/brand-guideline.jpg" alt="RAINPACK Official Brand Guideline" />
+        </div>
+        <div class="brand-identity-copy">
+          <span class="kicker-cyan">OFFICIAL BRAND IDENTITY</span>
+          <h3>Hệ Màu & Quy Chuẩn Logo RAINPACK</h3>
+          <p>
+            Nhận diện thương hiệu chính thức với chữ <strong>A</strong> cách điệu hình chiếc balo, phông chữ
+            <strong>iCiel Koni</strong> bo tròn và bộ 3 sắc xanh đặc trưng của những ngày mưa năng động.
+          </p>
+          <div class="brand-swatches-row">
+            <div class="swatch-card">
+              <div class="swatch-bar" style="background:#27AAE1"></div>
+              <div><strong>#27AAE1</strong><span>Rain Cyan · Chủ đạo</span></div>
+            </div>
+            <div class="swatch-card">
+              <div class="swatch-bar" style="background:#7FD6F7"></div>
+              <div><strong>#7FD6F7</strong><span>Sky Mist · Điểm nhấn</span></div>
+            </div>
+            <div class="swatch-card">
+              <div class="swatch-bar" style="background:#2B3990"></div>
+              <div><strong>#2B3990</strong><span>Pack Indigo · Nền đậm</span></div>
+            </div>
+          </div>
+          <div class="brand-tags">
+            <span>Tỷ lệ logo: 78 × 11</span>
+            <span>Font: iCiel Koni</span>
+            <span>Áp dụng đồng bộ Model 1 & Model 2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo-pill logo-pill-sm" href="#hero" aria-label="Back to top">
+          <img src="assets/images/brand-logo.png" alt="RAINPACK" />
+        </a>
+        <p>RAINPACK — Rainy Day Companion. Bộ sưu tập túi & balo chống nước với trải nghiệm 3D 360°.</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#details-backpack">Model 1 Info</a>
+        <a href="#model-1">Model 1 3D</a>
+        <a href="#details-crossbody">Model 2 Info</a>
+        <a href="#model-2">Model 2 3D</a>
+        <a href="#craft">Brand</a>
+      </div>
+      <div class="footer-copy">© 2026 RAINPACK · Interactive 3D Web</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       TRY IT ON MODAL (Weather Backdrop, Wireframe, Fit Reference, Custom File)
+       =================================================================== -->
+  <div class="modal-backdrop" id="tryOnModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="tryOnTitle">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+      <span class="kicker-cyan" id="tryOnKicker">STUDIO INTERACTIVE · TRY IT ON</span>
+      <h3 class="modal-title" id="tryOnTitle">3D Environment & Fit Preview</h3>
+      <p class="modal-desc">
+        Tùy chỉnh ánh sáng & phông nền cho mô hình 3D đang chọn, kiểm tra lưới 3D hoặc nạp thử file <code>.fbx</code> / <code>.glb</code> từ máy tính.
+      </p>
+
+      <div class="tryon-group">
+        <label>Atmosphere Backdrop</label>
+        <div class="pill-row">
+          <button class="opt-pill active" type="button" data-weather="studio">Ice Blue Studio</button>
+          <button class="opt-pill" type="button" data-weather="storm">Rainy Night</button>
+          <button class="opt-pill" type="button" data-weather="clean">Pure White</button>
+        </div>
+      </div>
+
+      <div class="tryon-group">
+        <label>3D Inspection Controls</label>
+        <div class="pill-row">
+          <button class="opt-pill active" type="button" id="modalRotateBtn">Auto-Rotate 360°: ON</button>
+          <button class="opt-pill" type="button" id="modalWireframeBtn">3D Wireframe: OFF</button>
+        </div>
+      </div>
+
+      <div class="tryon-group">
+        <label>Wear Fit Reference</label>
+        <div class="fit-preview-card">
+          <img id="fitPreviewImg" src="assets/images/p1-side.png" alt="Fit reference" />
+          <div>
+            <strong id="fitHeadline">Ergonomic Dual-Strap Fit</strong>
+            <p id="fitText">Contoured padded shoulder straps with Matte Black adjusters sit smoothly over daily outfits or raincoats.</p>
+          </div>
+        </div>
+      </div>
+
+      <label class="custom-file-box">
+        <input type="file" id="customModelInput" accept=".fbx,.glb,.gltf" hidden />
+        <span>Nạp thử file 3D từ máy tính (.fbx / .glb)</span>
+        <strong>Chọn file →</strong>
+      </label>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Zoom">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Classic self-contained scripts (works 100% by double-clicking index.html via file:// AND via http://) -->
+  <script src="vendor/three-bundle.js"></script>
+  <script src="models/textures-bundle.js"></script>
+  <script src="js/products-config.js"></script>
+  <script src="js/viewer3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
